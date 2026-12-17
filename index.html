@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Listen to the hive | Queen Cell Timing Advisor</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="vendor/react.js"></script>
+<script defer src="vendor/react-dom.js"></script>
+<script defer src="waves.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <svg width="42" height="46" viewBox="0 0 42 46" aria-hidden="true">
+    <path d="M21 2 39 12.5V33.5L21 44 3 33.5V12.5Z" fill="#0a3935"/>
+    <path d="M11 21v4m5-8v12m5-17v22m5-16v10m5-7v4" stroke="#ffca64" stroke-width="2.6" stroke-linecap="round"/>
+  </svg>
+  <b>Queen Cell Timing Advisor</b><a href="#results">Results ↓</a>
+</header>
+<main>
+<h1>Listen to the hive</h1>
+<section id="player" aria-label="Audio player">
+  <audio controls src="story.mp3"></audio>
+  <audio controls src="hive.wav"></audio>
+</section>
+<div class="notes">
+  <details><summary>Read the narration</summary><p>You just heard five seconds of a bee hive. The program measures the sound in sixty four frequency bands. It extracts a hundred and ninety two features to help a classifier distinguish recordings with and without a queen. The queen status of this sample is unknown. A separate experiment used historical hive sensors to decide when to move queen cells. With the timing advisor, incorrect go recommendations fell from about twenty three to eleven per thousand decisions. The advisor also recommended fewer moves. These results describe environmental conditions. Queen survival was not measured.</p></details>
+  <a href="hive.wav" download>Download WAV ↓</a>
+</div>
+<section id="results">
+  <div><small>Timing test · 3,183 decisions</small>
+  <h2>Fewer incorrect GO calls</h2>
+  <p>The advisor reduced incorrect recommendations to move a queen cell from 72 to 34. It also recommended fewer moves overall, giving a GO on 70.2% of decisions, down from 92%.</p></div>
+  <figure>
+    <figcaption>Incorrect GO calls per 1,000 decisions</figcaption>
+    Before · No forecast <strong>22.6</strong>
+    <div><i style="width:90.4%"></i></div>
+    After · Timing advisor <strong>10.7</strong>
+    <div><i style="width:42.8%"></i></div>
+  </figure>
+</section>
+<p class="caveat">This separate test used historical sensor readings from one hive. It assessed environmental conditions for moving cells. Queen survival was not measured.</p>
+</main>
+<footer>Audio excerpt from <a href="https://www.kaggle.com/datasets/annajyang/beehive-sounds">Smart Bee Colony Monitor</a> via the supplied YAMNet notebook. Synthetic narration. Timing data from <a href="https://www.kaggle.com/datasets/se18m502/bee-hive-metrics">HOBOS</a>.</footer>
+</body></html>
